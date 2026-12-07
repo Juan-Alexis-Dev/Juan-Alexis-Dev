@@ -1,9 +1,21 @@
 ## Hola, soy Juan Alexis 👋
 
-Estudiante de **Ingeniería en Software y Sistemas Computacionales** en la Universidad Cuauhtémoc, Querétaro. Desarrollo apps móviles y de escritorio con **Flutter** y aplicaciones web con **PHP y MySQL**, y estoy buscando **prácticas profesionales** como desarrollador junior.
+Desarrollo apps móviles con Flutter y aplicaciones web con PHP y MySQL. Estudio Ingeniería en Software en Querétaro y busco prácticas profesionales como desarrollador junior.
 
-- 📍 Querétaro, México
-- 📫 [LinkedIn](https://www.linkedin.com/in/juan-alexis-dev/) · <juanalexismartinez557@gmail.com>
+Me gusta entender el problema antes de escribir código: primero defino el objetivo, después diseño la solución y luego la construyo y la documento.
+
+Así he trabajado en mis dos proyectos principales:
+
+▸ PlayTier: app para Android, Linux y Windows que complementa a Spotify y hace que tus canciones favoritas suenen más. La llevé de los requisitos a la versión 1.0 con Flutter, SQLite, 5 APIs externas, más de 800 pruebas automatizadas e integración continua.
+
+▸ RentGo: app web de renta de vehículos. Lideré a un equipo de 5 personas, diseñé la arquitectura en PHP y MySQL y desarrollé la autenticación y los roles.
+
+También tengo bases de redes (VLAN, Cisco, MikroTik), Linux y Azure. Promedio de 9.6, inglés B2 y egreso en agosto de 2027.
+
+Busco un equipo donde pueda aportar código y aprender cómo se construye software en producción.
+
+💻 github.com/Juan-Alexis-Dev
+📫 juanalexismartinez557@gmail.com
 
 ---
 
