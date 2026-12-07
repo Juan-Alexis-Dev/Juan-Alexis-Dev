@@ -1,32 +1,58 @@
 ## Hola, soy Juan Alexis 👋
 
-Estudiante de **Ingeniería en Software y Sistemas Computacionales** en la Universidad Cuauhtémoc, Querétaro. Me interesa el desarrollo web, móvil, las bases de datos, los data center y estoy buscando **prácticas profesionales**.
+Estudiante de **Ingeniería en Software y Sistemas Computacionales** en la Universidad Cuauhtémoc, Querétaro. Desarrollo apps móviles y de escritorio con **Flutter** y aplicaciones web con **PHP y MySQL**, y estoy buscando **prácticas profesionales** como desarrollador junior.
 
-- 🔭 Actualmente aprendo desarrollo móvil con **Flutter** y frontend con **React + TypeScript**.
-- 🧩 He trabajado con PHP, MySQL, C++, Python y React.
 - 📍 Querétaro, México
 - 📫 [LinkedIn](https://www.linkedin.com/in/juan-alexis-dev/) · <juanalexismartinez557@gmail.com>
 
+---
+
+### ⭐ Proyecto principal: PlayTier
+
+<a href="https://github.com/Juan-Alexis-Dev/PlayTier">
+  <img src="assets/playtier.png" alt="PlayTier: Your favorite songs play more" width="100%">
+</a>
+
+**App multiplataforma (Android, Linux y Windows) que complementa a Spotify** para quienes guardan toda su música en una sola playlist: niveles de "me gusta" del 1 al 5, aleatorio ponderado (tus favoritas suenan más, nunca seguidas), playlists automáticas por género y artista, filtros en milisegundos, descubrimiento de música y letras sincronizadas.
+
+- **Flutter/Dart** con arquitectura **MVVM**, repositorios y Provider; base de datos local con SQLite (drift).
+- 5 APIs externas (Spotify Web API y App Remote SDK, MusicBrainz, ListenBrainz, Wikipedia, LRCLIB) con **OAuth 2.0 + PKCE**, caché y control de límites.
+- Más de **800 pruebas automatizadas**, CI en GitHub Actions y **releases firmados** para cada plataforma.
+- Hecho de principio a fin: requisitos, arquitectura, roadmap por versiones (v0.1 → v1.0), issues y pull requests.
+
+[**Ver el repositorio**](https://github.com/Juan-Alexis-Dev/PlayTier) · [**Descargar v1.0**](https://github.com/Juan-Alexis-Dev/PlayTier/releases/latest)
+
+---
+
+### 🚗 RentGo
+
+**App web de renta de vehículos** con roles, reservas, pagos y panel de administración, hecha en equipo de 5 personas. Fui **líder del proyecto**: coordiné al equipo, diseñé la arquitectura en **PHP orientado a objetos** con MySQL y stored procedures, y desarrollé sesiones, autenticación y roles.
+
+[**Ver el repositorio**](https://github.com/Juan-Alexis-Dev/RentGo)
+
+---
+
+### Otros proyectos
+
+| Proyecto | Descripción |
+|---|---|
+| [Compilador](https://github.com/Juan-Alexis-Dev/Compilador) | Analizador léxico, sintáctico y semántico con interfaz gráfica (C++) |
+| [Snake Evolution](https://github.com/Juan-Alexis-Dev/Serpiente) | Snake con modos de juego, 2 jugadores, tienda y leaderboard (C++/CLI) |
+| [Filtros faciales](https://github.com/Juan-Alexis-Dev/filtros-faciales) | Detección facial en tiempo real y filtro Sobel en el navegador (JavaScript, MediaPipe) |
 
 ### Tecnologías
 
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
-
-### Proyectos destacados
-
-| Proyecto | Descripción |
-|---|---|
-| [RentGo](https://github.com/Juan-Alexis-Dev/RentGo) | App web de renta de vehículos con roles, reservas, pagos y panel de administración (PHP, MySQL) |
-| [Compilador](https://github.com/Juan-Alexis-Dev/Compilador) | Analizador léxico, sintáctico y semántico con interfaz gráfica (C++) |
-| [Snake Evolution](https://github.com/Juan-Alexis-Dev/Serpiente) | Snake con modos de juego, 2 jugadores, tienda y leaderboard (C++/CLI) |
-| [Filtros faciales](https://github.com/Juan-Alexis-Dev/filtros-faciales) | Detección facial en tiempo real y filtro Sobel en el navegador (JavaScript, MediaPipe) |
