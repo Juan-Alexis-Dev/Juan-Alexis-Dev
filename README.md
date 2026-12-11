@@ -21,7 +21,7 @@ Busco un equipo donde pueda aportar código y aprender cómo se construye softwa
 
 💻 github.com/Juan-Alexis-Dev
 📫 juanalexismartinez557@gmail.com
->>>>>>> 6bf925a4edcaa64e534a5f0854b03114952e8007
+
 
 ---
 
