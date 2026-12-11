@@ -3,6 +3,7 @@
 Estudiante de **Ingeniería en Software y Sistemas Computacionales** en la Universidad Cuauhtémoc, Querétaro. Desarrollo apps móviles y de escritorio con **Flutter** y aplicaciones web con **PHP y MySQL**, y estoy buscando **prácticas profesionales** como desarrollador junior.
 
 - 📍 Querétaro, México
+- 🎓 Promedio 9.6 · Inglés B2 · Egreso en agosto de 2027
 - 📫 [LinkedIn](https://www.linkedin.com/in/juan-alexis-dev/) · <juanalexismartinez557@gmail.com>
 
 ---
@@ -32,6 +33,22 @@ Estudiante de **Ingeniería en Software y Sistemas Computacionales** en la Unive
 
 ---
 
+### 🚧 VEH_ACCESS
+
+**Control de acceso vehicular para un fraccionamiento**, en **C** sobre una Blue Pill **STM32**: identifica al usuario con tarjeta RFID o botón y abre la barrera (servomotor) según su tipo y el horario. Proyecto en equipo de 3 personas; me encargué de la **lógica de acceso** y los componentes compartidos.
+
+[**Ver el repositorio**](https://github.com/Juan-Alexis-Dev/VEH_ACCESS)
+
+---
+
+### 📅 Organiza-T
+
+**App de organización personal** con lista de tareas y hábitos con racha, hecha en **Flutter** con cámara, GPS y una API REST. Proyecto en equipo de 4 personas; desarrollé la **base de la app**, tareas, ajustes e inicio, además de la **integración y las pruebas**.
+
+[**Ver el repositorio**](https://github.com/Juan-Alexis-Dev/Organiza-T)
+
+---
+
 ### Otros proyectos
 
 | Proyecto | Descripción |
@@ -50,9 +67,13 @@ Estudiante de **Ingeniería en Software y Sistemas Computacionales** en la Unive
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![STM32](https://img.shields.io/badge/STM32-03234B?logo=stmicroelectronics&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+
+**Redes:** VLANs, Cisco y MikroTik
