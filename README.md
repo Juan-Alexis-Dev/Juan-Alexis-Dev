@@ -2,11 +2,10 @@
 
 Desarrollo apps móviles con Flutter y aplicaciones web con PHP y MySQL. Estudio Ingeniería en Software en Querétaro y busco prácticas profesionales como desarrollador junior.
 
-<<<<<<< HEAD
 - 📍 Querétaro, México
-- 🎓 Promedio 9.6 · Inglés B2 · Egreso en agosto de 2027
+- 🎓 Inglés B2 · Egreso en agosto de 2027
 - 📫 [LinkedIn](https://www.linkedin.com/in/juan-alexis-dev/) · <juanalexismartinez557@gmail.com>
-=======
+
 Me gusta entender el problema antes de escribir código: primero defino el objetivo, después diseño la solución y luego la construyo y la documento.
 
 Así he trabajado en mis dos proyectos principales:
@@ -21,7 +20,6 @@ Busco un equipo donde pueda aportar código y aprender cómo se construye softwa
 
 💻 github.com/Juan-Alexis-Dev
 📫 juanalexismartinez557@gmail.com
-
 
 ---
 
