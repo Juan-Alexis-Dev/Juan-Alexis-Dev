@@ -2,26 +2,21 @@
 
 Desarrollo apps móviles con Flutter y aplicaciones web con PHP y MySQL. Estudio Ingeniería en Software en Querétaro y busco prácticas profesionales como desarrollador junior.
 
-<<<<<<< HEAD
 - 📍 Querétaro, México
 - 🎓 Promedio 9.6 · Inglés B2 · Egreso en agosto de 2027
 - 📫 [LinkedIn](https://www.linkedin.com/in/juan-alexis-dev/) · <juanalexismartinez557@gmail.com>
-=======
+
 Me gusta entender el problema antes de escribir código: primero defino el objetivo, después diseño la solución y luego la construyo y la documento.
 
 Así he trabajado en mis dos proyectos principales:
 
-▸ PlayTier: app para Android, Linux y Windows que complementa a Spotify y hace que tus canciones favoritas suenen más. La llevé de los requisitos a la versión 1.0 con Flutter, SQLite, 5 APIs externas, más de 800 pruebas automatizadas e integración continua.
+▸ **PlayTier:** app para Android, Linux y Windows que complementa a Spotify y hace que tus canciones favoritas suenen más. La llevé de los requisitos a la **versión 2.0**, publicada con actualización desde la 1.0 sin perder datos, con Flutter, SQLite, 6 APIs externas, más de 1,000 pruebas automatizadas e integración continua.
 
-▸ RentGo: app web de renta de vehículos. Lideré a un equipo de 5 personas, diseñé la arquitectura en PHP y MySQL y desarrollé la autenticación y los roles.
+▸ **RentGo:** app web de renta de vehículos. Lideré a un equipo de 5 personas, diseñé la arquitectura en PHP y MySQL y desarrollé la autenticación y los roles.
 
-También tengo bases de redes (VLAN, Cisco, MikroTik), Linux y Azure. Promedio de 9.6, inglés B2 y egreso en agosto de 2027.
+También tengo bases de redes (VLAN, Cisco, MikroTik), Linux y Azure.
 
 Busco un equipo donde pueda aportar código y aprender cómo se construye software en producción.
-
-💻 github.com/Juan-Alexis-Dev
-📫 juanalexismartinez557@gmail.com
->>>>>>> 6bf925a4edcaa64e534a5f0854b03114952e8007
 
 ---
 
@@ -33,12 +28,15 @@ Busco un equipo donde pueda aportar código y aprender cómo se construye softwa
 
 **App multiplataforma (Android, Linux y Windows) que complementa a Spotify** para quienes guardan toda su música en una sola playlist: niveles de "me gusta" del 1 al 5, aleatorio ponderado (tus favoritas suenan más, nunca seguidas), playlists automáticas por género y artista, filtros en milisegundos, descubrimiento de música y letras sincronizadas.
 
-- **Flutter/Dart** con arquitectura **MVVM**, repositorios y Provider; base de datos local con SQLite (drift).
-- 5 APIs externas (Spotify Web API y App Remote SDK, MusicBrainz, ListenBrainz, Wikipedia, LRCLIB) con **OAuth 2.0 + PKCE**, caché y control de límites.
-- Más de **800 pruebas automatizadas**, CI en GitHub Actions y **releases firmados** para cada plataforma.
-- Hecho de principio a fin: requisitos, arquitectura, roadmap por versiones (v0.1 → v1.0), issues y pull requests.
+**Nuevo en la v2.0:** español e inglés, modo claro y oscuro, playlists inteligentes que agregan canciones nuevas solas, 4 modos de aleatorio (uno con sugerencias de música parecida), portadas personalizadas, y en Android un widget de pantalla de inicio y una notificación para calificar canciones desde la pantalla de bloqueo.
 
-[**Ver el repositorio**](https://github.com/Juan-Alexis-Dev/PlayTier) · [**Descargar v1.0**](https://github.com/Juan-Alexis-Dev/PlayTier/releases/latest)
+- **Flutter/Dart** con arquitectura **MVVM**, repositorios y Provider; base de datos local con SQLite (drift) y **migraciones de esquema** que conservan los datos al actualizar.
+- 6 APIs externas (Spotify Web API y App Remote SDK, MusicBrainz, ListenBrainz, Wikipedia, LRCLIB y GitHub) con **OAuth 2.0 + PKCE**, caché y control de límites.
+- **Código nativo en Kotlin** para el widget y la notificación de Android, conectado a Flutter con method channels.
+- Más de **1,000 pruebas automatizadas**, CI en GitHub Actions y **releases firmados** para cada plataforma.
+- Hecho de principio a fin: requisitos, arquitectura, roadmap por versiones (v0.1 → v2.0), issues y pull requests.
+
+[**Ver el repositorio**](https://github.com/Juan-Alexis-Dev/PlayTier) · [**Descargar v2.0**](https://github.com/Juan-Alexis-Dev/PlayTier/releases/latest)
 
 ---
 
@@ -78,6 +76,7 @@ Busco un equipo donde pueda aportar código y aprender cómo se construye softwa
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
