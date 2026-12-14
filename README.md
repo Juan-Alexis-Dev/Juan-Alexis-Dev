@@ -18,12 +18,9 @@ También tengo bases de redes (VLAN, Cisco, MikroTik), Linux y Azure.
 
 Busco un equipo donde pueda aportar código y aprender cómo se construye software en producción.
 
-<<<<<<< HEAD
-=======
 💻 github.com/Juan-Alexis-Dev
 📫 juanalexismartinez557@gmail.com
 
->>>>>>> d78fdf1bd3d499b65d79f07a29f1b1405887a46f
 ---
 
 ### ⭐ Proyecto principal: PlayTier
